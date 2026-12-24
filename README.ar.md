@@ -8,7 +8,7 @@
 
 المرضى، مخطط الأسنان، المواعيد، التقديرات والصندوق: كل شيء في مكان واحد.<br/>مصمم للعيادات الخاصة في الجزائر. بالعربية والفرنسية والإنجليزية.
 
-<a href="https://github.com/mi2odev/sourire-download/releases/latest/download/SourireSetup.exe"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D9%84%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-0E7C86?style=for-the-badge&logoColor=white" alt="تحميل لويندوز" height="46" /></a>
+<a href="https://github.com/mi2odev/sourire-download/releases/latest/download/SourireSetup.exe"><img src="https://img.shields.io/badge/%D8%AA%D8%AD%D9%85%D9%8A%D9%84_%D9%84%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-0E7C86?style=flat-square&logoColor=white" alt="تحميل لويندوز" height="46" /></a>
 &nbsp;
 <a href="https://wa.me/213542866839?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D9%86%D8%A7%20%D9%85%D9%87%D8%AA%D9%85%20%D8%A8%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC%20Sourire%20%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%AA%D9%8A."><img src="https://img.shields.io/badge/WhatsApp-0542_86_68_39-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="واتساب ⁦0542 86 68 39⁩" height="46" /></a>
 
